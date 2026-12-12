@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyTelkomsel - Prototype Worksheet 12</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">t</span><span>MyTelkomsel</span></div>
+    <div class="top-actions"><span class="muted">Prototype Worksheet 12</span><button class="avatar" aria-label="Profil">HP</button></div>
+  </header>
+
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="profile-card">
+        <div class="avatar large">HP</div>
+        <div><strong>Hendra</strong><small>0812-3456-7890</small></div>
+      </div>
+      <nav>
+        <button class="nav-item active" data-go="dashboard">⌂ <span>Beranda</span></button>
+        <button class="nav-item" data-go="home">▦ <span>Beli Paket</span></button>
+        <button class="nav-item" data-go="history">▤ <span>Riwayat Transaksi</span></button>
+      </nav>
+      <div class="side-note"><strong>Catatan prototype</strong><p>Data akun dan transaksi di sini merupakan data simulasi untuk kebutuhan tugas.</p></div>
+    </aside>
+
+    <section class="content">
+      <div class="stepper" aria-label="Alur pembelian">
+        <div class="step active" data-step="1"><b>1</b><span>Pilih Paket</span></div>
+        <i></i><div class="step" data-step="2"><b>2</b><span>Detail Paket</span></div>
+        <i></i><div class="step" data-step="3"><b>3</b><span>Data Pengguna</span></div>
+        <i></i><div class="step" data-step="4"><b>4</b><span>Pembayaran</span></div>
+        <i></i><div class="step" data-step="5"><b>5</b><span>Selesai</span></div>
+      </div>
+
+
+      <section class="screen active" id="screen-dashboard">
+        <div class="heading"><div><p class="eyebrow">BERANDA</p><h1>Halo, Hendra!</h1><p class="muted">Kelola paket dan transaksi nomor Telkomsel-mu.</p></div><div class="balance"><small>Pulsa tersedia</small><strong>Rp25.000</strong></div></div>
+        <div class="hero"><div><span class="pill">MyTelkomsel</span><h2>Semua kebutuhan koneksimu<br>ada di satu tempat.</h2><p>Pilih paket dan lanjutkan pembelian dengan data yang sudah tersimpan.</p><button class="primary dashboard-cta" data-go="home">Beli Paket</button></div><div class="hero-art">4G</div></div>
+        <div class="section-title"><h2>Akses cepat</h2><span class="muted">Pilih aktivitas</span></div>
+        <div class="quick-grid">
+          <button class="quick-card" data-go="home"><strong>▦ Beli Paket</strong><span class="muted">Lihat paket internet</span></button>
+          <button class="quick-card" data-go="history"><strong>▤ Riwayat Transaksi</strong><span class="muted">Lihat transaksi simulasi</span></button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-home">
+        <div class="heading"><div><p class="eyebrow">BERANDA</p><h1>Mau internetan apa hari ini?</h1><p class="muted">Pilih paket yang sesuai dengan kebutuhanmu.</p></div><div class="balance"><small>Pulsa tersedia</small><strong>Rp25.000</strong></div></div>
+        <div class="hero"><div><span class="pill">Rekomendasi untukmu</span><h2>Tetap terhubung<br>tanpa khawatir kehabisan kuota.</h2><p>Pilih paket data dan lanjutkan pembelian dengan mudah.</p></div><div class="hero-art">4G</div></div>
+        <div class="section-title"><h2>Paket internet</h2><span class="muted">Pilih salah satu paket</span></div>
+        <div class="package-grid">
+          <button class="package-card" data-package="Combo Sakti 15 GB" data-price="50000" data-validity="30 hari"><span class="pill">Populer</span><strong>Combo Sakti</strong><b class="quota">15 GB</b><span class="muted">Internet + telepon</span><strong class="price">Rp50.000</strong><span class="choose">Pilih paket →</span></button>
+          <button class="package-card" data-package="Internet OMG! 25 GB" data-price="75000" data-validity="30 hari"><span class="pill">Hemat</span><strong>Internet OMG!</strong><b class="quota">25 GB</b><span class="muted">Kuota utama</span><strong class="price">Rp75.000</strong><span class="choose">Pilih paket →</span></button>
+          <button class="package-card" data-package="Internet 10 GB" data-price="35000" data-validity="14 hari"><span class="pill">Fleksibel</span><strong>Internet</strong><b class="quota">10 GB</b><span class="muted">Kuota utama</span><strong class="price">Rp35.000</strong><span class="choose">Pilih paket →</span></button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-detail">
+        <button class="back" data-go="home">← Kembali ke paket</button>
+        <p class="eyebrow">DETAIL PAKET</p><h1>Periksa pilihan paketmu</h1>
+        <div class="detail-layout">
+          <div class="panel package-detail"><span class="pill">Paket pilihan</span><h2 id="detail-name">Combo Sakti 15 GB</h2><div class="big-quota" id="detail-quota">15 GB</div><p class="muted">Masa aktif <strong id="detail-validity">30 hari</strong></p><hr><div class="price-row"><span>Harga paket</span><strong id="detail-price">Rp50.000</strong></div></div>
+          <div class="panel"><h3>Informasi pembelian</h3><p class="muted">Pastikan paket yang dipilih sesuai dengan kebutuhanmu sebelum melanjutkan.</p><ul class="check-list"><li>Detail kuota ditampilkan sebelum pembayaran</li><li>Data nomor tujuan dapat diperiksa kembali</li><li>Data tersimpan tidak perlu diketik ulang</li></ul><button class="primary full" data-go="data">Lanjutkan</button></div>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-data">
+        <button class="back" data-go="detail">← Kembali ke detail paket</button>
+        <p class="eyebrow">DATA PENGGUNA</p><h1>Konfirmasi data pembelian</h1><p class="muted">Kami menampilkan data yang pernah disimpan agar kamu tidak perlu mengisinya kembali.</p>
+        <div class="panel data-panel">
+          <div class="saved-banner"><span class="check-icon">✓</span><div><strong>Data tersimpan ditemukan</strong><p>Periksa kembali sebelum melanjutkan pembayaran.</p></div><span class="saved-tag">Tersimpan</span></div>
+          <label for="phone">Nomor telepon</label><input id="phone" value="0812-3456-7890" inputmode="tel">
+          <label for="fullname">Nama pengguna</label><input id="fullname" value="Hendra Pasa">
+          <div class="inline-actions"><button class="text-button" id="edit-data">Ubah data</button><span class="muted" id="edit-hint">Data dapat diubah jika sudah tidak sesuai.</span></div>
+          <label class="save-option"><input type="checkbox" id="save-data" checked> Simpan data ini untuk pembelian berikutnya</label>
+          <div class="notice">Privasi: pastikan nomor tujuan sudah benar. Kesalahan nomor dapat memengaruhi penerimaan paket.</div>
+          <button class="primary full" id="confirm-data">Konfirmasi dan lanjutkan</button>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-payment">
+        <button class="back" data-go="data">← Kembali ke data pengguna</button>
+        <p class="eyebrow">PEMBAYARAN</p><h1>Periksa ringkasan pembelian</h1>
+        <div class="detail-layout">
+          <div class="panel"><h3>Ringkasan pesanan</h3><div class="summary-line"><span id="summary-package">Combo Sakti 15 GB</span><strong id="summary-price">Rp50.000</strong></div><div class="summary-line"><span>Nomor tujuan</span><strong id="summary-phone">0812-3456-7890</strong></div><hr><div class="summary-line total"><span>Total pembayaran</span><strong id="total-price">Rp50.000</strong></div></div>
+          <div class="panel"><h3>Metode pembayaran</h3><label class="method selected"><input type="radio" name="method" checked> Pulsa</label><label class="method"><input type="radio" name="method"> E-wallet (simulasi)</label><label class="method"><input type="radio" name="method"> Transfer bank (simulasi)</label><p class="muted small">Metode pembayaran pada prototype hanya simulasi dan tidak memproses transaksi nyata.</p><div id="payment-warning" class="payment-warning" hidden></div><button class="primary full" id="pay-now">Bayar sekarang</button></div>
+        </div>
+      </section>
+
+      <section class="screen" id="screen-success">
+        <div class="success-wrap panel"><div class="success-icon">✓</div><p class="eyebrow">TRANSAKSI SELESAI</p><h1>Pembelian berhasil!</h1><p class="muted">Paket berhasil disimulasikan untuk nomor tujuan berikut.</p><div class="receipt"><div><span>Paket</span><strong id="receipt-package">Combo Sakti 15 GB</strong></div><div><span>Nomor tujuan</span><strong id="receipt-phone">0812-3456-7890</strong></div><div><span>Total</span><strong id="receipt-price">Rp50.000</strong></div><div><span>Status</span><strong class="status">Berhasil (simulasi)</strong></div></div><button class="primary" data-go="home">Kembali ke beranda</button></div>
+      </section>
+
+      <section class="screen" id="screen-history">
+        <p class="eyebrow">RIWAYAT TRANSAKSI</p><h1>Aktivitas pembelianmu</h1>
+        <p class="muted">Daftar transaksi yang berhasil dilakukan pada sesi prototype ini.</p>
+        <div class="panel history-panel" id="history-list">
+          <div class="empty-history"><div class="empty-icon">▤</div><strong>Belum ada transaksi</strong><p class="muted">Transaksi yang berhasil dilakukan akan muncul di halaman ini.</p><button class="primary" data-go="home">Mulai beli paket</button></div>
+        </div>
+      </section>
+      <footer>Prototype edukasi Worksheet 12 · Bukan aplikasi resmi atau layanan transaksi MyTelkomsel.</footer>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
